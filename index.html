@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой первый сайт</title>
+</head>
+
+<body>
+    <header>
+        <h1>Основная инфа</h1>
+        <p>Я парень не плохой</p>
+        <nav>
+    <a href="index.html" class="active">Главная</a>
+    <a href="about.html">Обо мне</a>
+    <a href="contacts.html">Контакты</a>
+</nav>
+    </header>
+
+
+    <main>
+        <section>
+            <p>Это мой первый сайт. Я учусь веб-разработке!</p>
+
+            <h2>Мой второй заголовок</h2>
+            <p> Тут я пишу всякие прикольчики</p>
+</section>
+<section>
+    <h2>Мои любимые игры</h2>
+
+    <div class="games">
+
+        <div class="card">
+            <img src="images/dota2.jpg" alt="Dota 2">
+            <h3>Dota 2</h3>
+            <p>Стратегия и командная игра</p>
+        </div>
+
+        <div class="card">
+            <img src="images/cs2.jpg" alt="CS2">
+            <h3>CS2</h3>
+            <p>Соревновательный шутер</p>
+        </div>
+
+        <div class="card">
+            <img src="images/mine.jpg" alt="Minecraft">
+            <h3>Minecraft</h3>
+            <p>Выживание и строительство</p>
+        </div>
+
+
+        <div class="card">
+            <img src="images/cyber.jpg" alt="Cyberpunk 2077">   
+            <h3>Cyberpunk 2077</h3>
+            <p>Ролевая игра</p>
+        </div>
+        </div>
+</section>
+
+
+
+
+        
+        <section>
+            <form>
+                <h2>Регистрация </h2>
+                <div>
+                    <label for="name">Имя:</label>
+                    <br>
+                    <input type="text" id="name" placeholder="Введите имя" minlength="3" maxlength="15" required>
+                </div>
+
+                <div>
+                    <label for="email">Email:</label>
+                    <br>
+                    <input type="email" id="email" placeholder="Введите Email" required>
+                </div>
+
+                <div>
+                    <label for="password">Пароль:</label>
+                    <br>
+                    <input type="password" id="password" placeholder="Введите пароль" minlength="8" maxlength="32"
+                        required>
+                </div>
+                <div>
+                    <input type="checkbox" id="agree" required>
+                    <label for="agree">Я не робот</label>
+                </div>
+
+
+
+
+
+
+                <button type="submit">Зарегистрироваться</button>
+
+
+                
+
+        
+        </form>
+    </section>
+    </main>
+<footer>
+    <p>© 2026. Мой первый сайт.</p>
+    <p>Автор: Антон</p>
+</footer>
+
+</body>
+
+</html>
