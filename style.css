@@ -193,5 +193,49 @@ h2 {
     .skill {
         width: 80%;
     }
-    
+}
+    .contact-form {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.contact-form div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    text-align: left;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    background-color: #10275c;
+    color: white;
+    border: 1px solid #254a91;
+    border-radius: 8px;
+    font-size: 16px;
+}
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #254a91;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #3562b5;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #5b8def;
+    border-color: #5b8def;
 }
