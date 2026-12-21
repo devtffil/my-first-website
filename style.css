@@ -239,3 +239,32 @@ h2 {
     outline: 2px solid #5b8def;
     border-color: #5b8def;
 }
+.light-theme {
+    background-color: #f0f4f8;
+    color: #172554;
+}
+
+.light-theme header {
+    background-color: #dbeafe;
+}
+
+.light-theme section {
+    background-color: white;
+    border-color: #bfdbfe;
+}
+
+.light-theme .card {
+    background-color: #e0eaff;
+}
+
+.light-theme h1,
+.light-theme h2,
+.light-theme h3,
+.light-theme p,
+.light-theme a {
+    color: #172554;
+}
+.light-theme nav a.active {
+    background-color: #254a91;
+    color: white;
+}
