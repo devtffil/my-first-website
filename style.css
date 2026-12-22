@@ -253,8 +253,10 @@ h2 {
     border-color: #bfdbfe;
 }
 
-.light-theme .card {
+.light-theme .card,
+.light-theme .skill {
     background-color: #e0eaff;
+
 }
 
 .light-theme h1,
@@ -267,4 +269,10 @@ h2 {
 .light-theme nav a.active {
     background-color: #254a91;
     color: white;
+}
+.light-theme .contact-form input,
+.light-theme .contact-form textarea {
+    background-color: #e0eaff;
+    color: #172554;
+    border-color: #bfdbfe;
 }
