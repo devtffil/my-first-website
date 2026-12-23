@@ -13,34 +13,7 @@ title.style.fontSize = "";
     }
 });
 
-function showGame(game, genre, year){
-    console.log(game + " — " + genre + " — "  + year);
-}
 
-showGame("Minecraft", "Песочница", 2011);
-showGame("Dota 2", "Стратегия", 2013);
-showGame("Cyberpunk 2077", "Ролевая игра", 2020);
-
-function calculatePrice(price, quantity) {
-    return price * quantity;
-}
-
-const total = calculatePrice(500, 3);
-
-console.log(total);
-const games = ["Minecraft", "Dota 2", "CS2", "Cyberpunk 2077"];
-
-console.log(games[2], games [3]);
-
-
-console.log(games [1], games [2]);
-games.push("Skyrim")
-games.push("GTA")
-games.pop ()
-console.log(games.length );
-games.forEach(function(game, index) {
-    console.log((index + 1) + ". " + game);
-});
 function createCard(name, description, image) {
     const newCard = document.createElement("div");
     newCard.classList.add("card");
@@ -63,13 +36,55 @@ function createCard(name, description, image) {
     gamesContainer.appendChild(newCard);
 }
 
-createCard("Skyrim", "Ролевая игра", "images/skyrim.jpg");
-const game = {
-    name: "Skyrim",
-    description: "Ролевая игра",
-    image: "images/skyrim.jpg"
-};
 
-console.log(game.name);
-console.log(game.description);
-console.log(game.image);
+const gameList = [
+    {
+        name: "Skyrim",
+        description: "Ролевая игра",
+        image: "images/skyrim.jpg"
+    },
+    {
+        name: "Minecraft",
+        description: "Выживание и строительство",
+        image: "images/mine.jpg"
+    },
+    {
+        name: "Dota 2",
+        description: "Стратегия и командная игра",
+        image: "images/dota2.jpg"
+    },
+    {
+        name: "Cyberpunk 2077",
+        description: "Ролевая игра",
+        image: "images/cyber.jpg"
+    },
+    {
+        name: "CS2",
+        description: "Соревновательный шутер",
+        image: "images/cs2.jpg"
+    },
+    ];
+    gameList.forEach(function(game) {
+    createCard(game.name, game.description, game.image);
+})
+const gameSearch = document.querySelector("#gameSearch");
+
+gameSearch.addEventListener("input", function() {
+    const searchText = gameSearch.value.toLowerCase();
+
+   const filteredGames = gameList.filter(function(game) {
+    return game.name.toLowerCase().includes(searchText) ||
+           game.description.toLowerCase().includes(searchText);
+});
+
+   const gamesContainer = document.querySelector(".games");
+gamesContainer.innerHTML = "";
+if (filteredGames.length === 0) {
+    gamesContainer.textContent = "Игры не найдены";
+}
+
+filteredGames.forEach(function(game) {
+    createCard(game.name, game.description, game.image);
+    });
+
+});

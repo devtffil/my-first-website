@@ -276,3 +276,33 @@ h2 {
     color: #172554;
     border-color: #bfdbfe;
 }
+#gameSearch {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 15px;
+    margin-bottom: 25px;
+    box-sizing: border-box;
+    background-color: #10275c;
+    color: white;
+    border: 1px solid #254a91;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#gameSearch:focus {
+    outline: 2px solid #5b8def;
+}
+
+#gameSearch::placeholder {
+    color: #9caed0;
+}
+
+.light-theme #gameSearch {
+    background-color: #e0eaff;
+    color: #172554;
+}
+
+.light-theme #gameSearch::placeholder {
+    color: #64748b;
+}
