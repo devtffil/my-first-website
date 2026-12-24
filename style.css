@@ -306,3 +306,91 @@ h2 {
 .light-theme #gameSearch::placeholder {
     color: #64748b;
 }
+#registerForm [role="alert"] {
+    color: #ff8585;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.light-theme #registerForm [role="alert"] {
+    color: #b91c1c;
+}
+#togglePassword {
+    display: block;
+    margin: 5px auto;
+    background-color: transparent;
+    color: #93baff;
+    font-size: 13px;
+    padding: 4px 8px;
+    border: none;
+    cursor: pointer;
+}
+
+#togglePassword:hover {
+    text-decoration: underline;
+}
+
+.light-theme #togglePassword {
+    color: #254a91;
+}
+#registerForm button[type="submit"] {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#registerForm button[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+#registerForm {
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+}
+
+#registerForm div {
+    width: 100%;
+}
+
+#registerForm input:not([type="checkbox"]) {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    background-color: #10275c;
+    color: white;
+    border: 1px solid #254a91;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-top: 6px;
+}
+
+#registerForm input:focus {
+    outline: 2px solid #5b8def;
+}
+
+#registerForm input::placeholder {
+    color: #9caed0;
+}
+
+.light-theme #registerForm input:not([type="checkbox"]) {
+    background-color: #e0eaff;
+    color: #172554;
+    border-color: #bfdbfe;
+}
+
+.light-theme #registerForm input::placeholder {
+    color: #64748b;
+}
+#successMessage {
+    color: #4ade80;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.light-theme #successMessage {
+    color: #15803d;
+}

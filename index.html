@@ -2,7 +2,7 @@
 <html lang="ru">
 
 <head>
-   <link rel="stylesheet" href="style.css?v=2">
+   <link rel="stylesheet" href="style.css?v=3">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Мой первый сайт</title>
@@ -44,29 +44,35 @@
 
         
         <section>
-            <form>
+            <form id="registerForm" novalidate>
                 <h2>Регистрация </h2>
                 <div>
                     <label for="name">Имя:</label>
                     <br>
                     <input type="text" id="name" placeholder="Введите имя" minlength="3" maxlength="15" required>
+                    <p id="nameError" role="alert"></p>
                 </div>
 
                 <div>
                     <label for="email">Email:</label>
                     <br>
                     <input type="email" id="email" placeholder="Введите Email" required>
+                    <p id="emailError" role="alert"></p>
                 </div>
 
                 <div>
-                    <label for="password">Пароль:</label>
-                    <br>
-                    <input type="password" id="password" placeholder="Введите пароль" minlength="8" maxlength="32"
-                        required>
-                </div>
+    <label for="password">Пароль:</label>
+    <br>
+    <input type="password" id="password"
+           placeholder="Введите пароль"
+           minlength="8" maxlength="32" required>
+           <button type="button" id="togglePassword">Показать пароль</button>
+    <p id="passwordError" role="alert"></p>
+</div>
                 <div>
                     <input type="checkbox" id="agree" required>
                     <label for="agree">Я не робот</label>
+                    <p id="agreeError" role="alert"></p>
                 </div>
 
 
@@ -79,7 +85,7 @@
 
                 
 
-        
+        <p id="successMessage" role="status"></p>
         </form>
     </section>
     </main>

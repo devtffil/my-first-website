@@ -88,3 +88,69 @@ filteredGames.forEach(function(game) {
     });
 
 });
+const registerForm = document.querySelector("#registerForm");
+
+registerForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const username = document.querySelector("#name").value.trim();
+    const email = document.querySelector("#email");
+    const password = document.querySelector("#password").value;
+    const agree = document.querySelector("#agree").checked;
+
+    const nameError = document.querySelector("#nameError");
+    const emailError = document.querySelector("#emailError");
+    const passwordError = document.querySelector("#passwordError");
+    const agreeError = document.querySelector("#agreeError");
+
+    nameError.textContent = "";
+    emailError.textContent = "";
+    passwordError.textContent = "";
+    agreeError.textContent = "";
+
+    let isValid = true;
+
+    if (username.length < 3 || username.length > 15) {
+        nameError.textContent = "Имя должно содержать от 3 до 15 символов";
+        isValid = false;
+    } else if (/^\d+$/.test(username)) {
+        nameError.textContent = "Имя не должно состоять только из цифр";
+        isValid = false;
+    }
+
+    if (!email.validity.valid) {
+        emailError.textContent = "Введите корректную электронную почту";
+        isValid = false;
+    }
+
+    if (password.length < 8 || password.length > 32) {
+        passwordError.textContent = "Пароль должен содержать от 8 до 32 символов";
+        isValid = false;
+    }
+
+    if (!agree) {
+        agreeError.textContent = "Поставьте галочку";
+        isValid = false;
+    }
+
+    const successMessage = document.querySelector("#successMessage");
+
+successMessage.textContent = "";
+
+if (isValid) {
+    successMessage.textContent = "Форма успешно заполнена!";
+}
+    }
+);
+const passwordInput = document.querySelector("#password");
+const togglePassword = document.querySelector("#togglePassword");
+
+togglePassword.addEventListener("click", function() {
+    if (passwordInput.type === "password") {
+        passwordInput.type = "text";
+        togglePassword.textContent = "Скрыть пароль";
+    } else {
+        passwordInput.type = "password";
+        togglePassword.textContent = "Показать пароль";
+    }
+});
